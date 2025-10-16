@@ -1,0 +1,70 @@
+body{
+    background-color: aquamarine;
+}
+.navbar{
+    background-color: rgb(247, 131, 131);
+    flex-wrap: wrap;
+     animation-name: eva;
+ animation-duration: 3s;
+ animation-delay: 1s;
+ animation-iteration-count: infinite;
+ animation-direction: alternate-reverse;
+ animation-fill-mode: backwards;
+}
+.navbar ul{
+    gap: 20px;
+    display: flex;
+}
+.navbar ul li{
+    position: relative;
+  display: flex;
+  bottom: 20px;
+ justify-items: center;
+ transition: 0.3s;
+ color: rgb(245, 244, 244);
+ cursor: pointer;
+ width: 6vw;
+}
+@keyframes eva{
+    from {background-color: rgb(119, 119, 201);}
+    to{background-color: rgb(151, 75, 151);}
+}
+.navbar ul li:hover{
+    background-color: aqua;
+}
+.logo{
+    top: 20px;
+    position: relative;
+    color: rgb(255, 0, 200);
+    left: 1200px;
+   
+}
+.logo:hover{
+    width: 5vw;
+     transition: 0.3s;
+     text-align: center;
+     background-color: blue;
+     border-radius: 5px;
+}
+.search-box{
+    gap: 0px;
+}
+.search-box input{
+    width: 20vw;
+    height: 3vh;
+    position: relative;
+    text-align: center;
+    bottom: 20px;
+    margin-left: 270px;
+    cursor: pointer;
+}
+.search-box button{
+    position: relative;
+    bottom: 20px;
+    height: 4vh;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.search-box button:hover{
+    background-color: blue;
+}

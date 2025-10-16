@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+ <html>
+<head>
+    <title>my javascript</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js"></script>
+</head>
+    <body>
+        <h3>this is my first javascript</h3>
+        <button type="button" onclick="document.getElementById('demo').innerHTML=Date()">
+        click me to get time.</button>
+        <p id="demo"></p>
+<br>
+        <p id="demo"></p>
+        <script>
+        let a=3;
+        let b=2;
+        let sum=3+2;
+        document.write(sum)
+       </script>
+       <br>
+       <p id="demo"></p>
+       <script>
+        let lastname="evariste";
+        let lasname="bapfekurera";
+        document.getElementById("demo").innerHTML=lasname;
+       </script>
+<br>
+       <script>
+        let i;
+        let j;
+        for(i=1;i<=5;i++)
+        for(j=1;j<=5;j++)
+    if(i>=j)
+    document.write('*');
+else
+document.write('\n');
+document.write('');
+       </script>
+<br>
+       <script>
+        let age=18;
+        if(age>=18)
+        document.write('allowed to vote');
+    else if(age<=18)
+    document.write('not allowed to vote');
+else
+document.write('invalid input number');
+       </script>
+       <br><br>
+       <script>
+        let n;
+        if(n%2==0)
+        document.write('number is even');
+    else if(n%2==1)
+    document.write('number is odd');
+else
+document.write('no number initialized');
+       </script>
+       <br><br>
+       <script>
+       let r=5;
+       let k=10;
+       let e;
+       document.write('before swapping:\n\n');
+       document.write('r='+5);
+       document.write(',');
+       document.write('k='+10);
+       document.write('\n\n');
+       document.write('after swapping:\n\n');
+       e=r+k;
+       r=k;
+       k=e;
+       document.write('r='+10);
+       document.write(',');
+       document.write('k='+5);
+       </script>
+       <br>
+       <br>
+        <p id="demo"></p>
+           <script>
+            function myfunction(p1,p2){
+                return p1*p2;
+            }
+            let result=myfunction(3,5);
+            document.getElementById("demo").innerHTML="the result is="+result;
+       </script>
+       <br>
+       <p id="demo"></p>
+       <script>
+       function myfunction(p1,p2,p3){
+        return p1+p2+p3;
+       }
+       let resul=myfunction(2,4,6);
+       document.getElementById("demo").innerHTML="the result of d="+d;
+       </script>
+       <br><br>
+       <header>
+       <nav class="navbar">
+        <div class="logo">evariste</div>
+       <ul>
+        <li><a href="#home">home</a></li>
+        <li><a href="#contact">contact</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#product">product</a></li>
+        <li><a href="#project">project</a></li>
+       <div class="search-box">
+        <input type="text" placeholder="search here....">
+        <button type="search">search</button>
+       </div>
+        </ul>
+       </nav>
+    </header>
+    <button onclick="document.getElementById('myname').src='./image.pn'">turn on my image</button>
+    <img id="myname" src="image/download (1).jpeg" style="width: 10vw;height: 10vh;">
+    <button onclick="document.getElementById('myname').src='./image/download(1).jpeg'">turn off my image</button>
+    <fieldset>
+        <h1 id="demo">this is my first javascript 2025</h1>
+        <script>
+            console.log("hello evariste");
+        </script>
+    </fieldset>
+    </body>
+ </html>
